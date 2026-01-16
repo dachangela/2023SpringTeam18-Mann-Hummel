@@ -1,0 +1,55 @@
+version: "3.5"
+
+services:
+  dynamodb:
+    container_name: local-dynamodb
+    image: amazon/dynamodb-local
+    ports:
+      - "8000:8000"
+    volumes:
+      - dynamodata:/home/dynamodblocal
+    working_dir: /home/dynamodblocal
+    command: "-jar DynamoDBLocal.jar -sharedDb -dbPath ."
+  
+  event_main:
+    container_name: local-event-backend
+    build: 
+      network: host
+      context: ./event_backend
+      dockerfile: Dockerfile
+    ports:
+      - "443:443"
+    volumes:
+      - /etc/pki/tls/private/sd-vm02.csc.ncsu.edu.key:/code/sd-vm02.csc.ncsu.edu.key
+      - /etc/pki/tls/certs/sd-vm02.csc.ncsu.edu.crt:/code/sd-vm02.csc.ncsu.edu.crt
+      - /etc/pki/tls/certs/incommon.crt:/code/incommon.crt
+      - ./database:/code/database
+    env_file:
+      - ./event_backend/.env
+    depends_on:
+      - "dynamodb"
+  
+  api_main:
+    container_name: local-api-backend
+    build: 
+      network: host
+      context: ./api_backend
+      dockerfile: Dockerfile
+    volumes:
+      - ./database:/code/database
+    ports:
+      - "8080:8080"
+    depends_on:
+      - "dynamodb"
+  
+  frontend:
+    container_name: local-frontend
+    build: 
+      network: host
+      context: ./frontend/frontend
+      dockerfile: Dockerfile
+    ports: 
+      - "3000:3000"
+
+volumes:
+  dynamodata: {}

@@ -1,0 +1,168 @@
+html {
+  height: 100%;
+  
+  /* background-color:#bcebd2; */
+}
+
+
+.cp-project-select-menu {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  margin-right: 50px;
+  font-family: "GothamMedium";
+  /* background-color:#bcebd2; */
+}
+
+.mySelect__value-container {
+  height: 38px;
+}
+
+.cp-project-search {
+  display: flex;
+}
+
+.generate-report-button {
+  padding: 10px;
+  position: fixed;
+  bottom: 90px;
+  right: 90px;
+  background-color: #00823c;
+  color: white;
+  border-radius: 5px;
+  font-family: "GothamMedium";
+}
+
+.generate-report-button:hover {
+  opacity: 0.75;
+}
+
+.generate-report-button:active {
+  transform: translateY(2px);
+}
+
+.cp-select-button {
+  padding: 10px;
+  margin-left: 2px;
+  background-color: #00823c;
+  color: white;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cp-select-button:hover {
+  opacity: 0.75;
+}
+
+.cp-JC-buttons {
+  font-family: "GothamMedium";
+  display: flex;
+}
+
+.cp-Jira-button {
+  width: 200px;
+  border: 3px solid #000000;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 20px;
+  background-color:#bcebd2;
+}
+
+.cp-Jira-button:hover {
+  opacity: 0.75;
+}
+
+/* cp-Jira-button is clicked */
+.JiraClicked { 
+  width: 200px;
+  border: 3px solid #000000;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: #00823c;
+  color: white;
+}
+.JiraClicked:hover {
+  opacity: 0.75;
+}
+
+/* cp-Confluence-button is clicked */
+.ConfluenceClicked { 
+  width: 200px;
+  border: 3px solid #000000;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: #00823c;
+  color: white;
+}
+.ConfluenceClicked:hover {
+  opacity: 0.75;
+}
+
+.cp-Confluence-button {
+  width: 200px;
+  border: 3px solid #000000;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 20px;
+  background-color:#bcebd2;
+}
+
+.cp-Confluence-button:hover {
+  opacity: 0.75;
+}
+
+
+.flex-container-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-container {
+  display: flex;
+  flex-flow: row-reverse nowrap; 
+  justify-content: space-around;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  /* background-color:#bcebd2; */
+}
+
+.flex-item {
+  padding: 5px;
+  width: 600px;
+  margin-top: 10px;
+  margin-left: -300px;
+  font-weight: bold;
+}
+
+.title-project {
+  text-align: center;
+  font-size: 50px;
+  font-family: "GothamMedium";
+  background-color:#bcebd2;
+}
+
+.stat-label {
+  margin-top: -130px;
+  text-align: center;
+  font-size: 20px;
+  font-family: "GothamMedium";
+}
+
+.stat-text {
+  margin-left: -60px;
+  text-align: left;
+  font-size: 15px;
+  font-family: "GothamMedium";
+}
+
+.stat-header {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}

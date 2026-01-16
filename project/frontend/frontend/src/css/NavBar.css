@@ -1,0 +1,43 @@
+.navbar {
+    background-color: #00823c;
+    font-family: "GothamMedium";
+}
+
+.navbar-logo-container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5px;
+    background-color: black;
+}
+
+.navbar-logo {
+    height: 7vmin;
+    pointer-events: none;
+    background-color: #00823c;
+    color: white;
+}
+.navbar-logo:hover {
+    opacity: 0.5;
+}
+
+.name {
+    font-size: 10px;
+    font-family: "GothamMedium";
+}
+
+.mannHummel {
+    text-align: left;
+}
+
+.search-project-container {
+    margin-right: 20px;
+    width: 350px;
+}
+
+.logo-button {
+    background-color: white;
+    color: #00823c;
+    font-family: "GothamMedium";
+    font-size: 20px;
+    text-align: center;
+}

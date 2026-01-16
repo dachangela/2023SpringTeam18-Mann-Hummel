@@ -1,0 +1,79 @@
+.rd-page {
+    font-family: "GothamMedium";
+}
+
+h1 {
+    flex: 2;
+    text-align: center;
+    background-color:#bcebd2;
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+    background-color:#bcebd2;
+}
+
+h4 {
+    text-align: center;
+}
+
+.line-graphs-container-1 {
+    display: grid;
+    grid-template-columns: 33% 33% 34%;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.line-graphs-container-2 {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin-bottom: 10px;
+}
+
+.line-graph-item {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.fullview-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.pie-charts-container {
+    display: grid;
+    grid-template-columns: 34% 33% 33%;
+}
+
+.pie-charts-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.download-stats-container {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.download-stats-button {
+    margin-right: 50px;
+    margin-bottom: 50px;
+    background-color: #00823c;
+    color: white;
+    border-radius: 5px;
+}
+
+.download-stats-button:hover {
+    opacity: 0.75;
+}
+
+.recharts-wrapper {
+    position: absolute;
+}

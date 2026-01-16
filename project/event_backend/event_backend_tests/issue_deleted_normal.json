@@ -1,0 +1,224 @@
+{
+   "timestamp":1677871818848,
+   "webhookEvent":"jira:issue_deleted",
+   "user":{
+      "self":"https://ncstate2023spring.atlassian.net/rest/api/2/user?accountId=63c9696f176040ff3bd2462b",
+      "accountId":"63c9696f176040ff3bd2462b",
+      "avatarUrls":{
+         "48x48":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+         "24x24":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+         "16x16":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+         "32x32":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png"
+      },
+      "displayName":"Joel Chacko",
+      "active":true,
+      "timeZone":"America/New_York",
+      "accountType":"atlassian"
+   },
+   "issue":{
+      "id":"1001",
+      "self":"https://ncstate2023spring.atlassian.net/rest/api/2/10138",
+      "key":"TPT1-1",
+      "fields":{
+         "statuscategorychangedate":"2023-03-03T13:42:04.880-0500",
+         "issuetype":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/issuetype/10120",
+            "id":"10120",
+            "description":"Bugs track problems or errors.",
+            "iconUrl":"https://ncstate2023spring.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10303?size=medium",
+            "name":"Bug",
+            "subtask":false,
+            "avatarId":10303,
+            "entityId":"fc9050d3-c00c-4b17-8af0-e9c0586782be",
+            "hierarchyLevel":0
+         },
+         "timespent":"None",
+         "customfield_10030":"None",
+         "project":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/project/10024",
+            "id":"101",
+            "key":"TPT1",
+            "name":"Test Project Test 1",
+            "projectTypeKey":"software",
+            "simplified":true,
+            "avatarUrls":{
+               "48x48":"https://ncstate2023spring.atlassian.net/rest/api/2/universal_avatar/view/type/project/avatar/10412",
+               "24x24":"https://ncstate2023spring.atlassian.net/rest/api/2/universal_avatar/view/type/project/avatar/10412?size=small",
+               "16x16":"https://ncstate2023spring.atlassian.net/rest/api/2/universal_avatar/view/type/project/avatar/10412?size=xsmall",
+               "32x32":"https://ncstate2023spring.atlassian.net/rest/api/2/universal_avatar/view/type/project/avatar/10412?size=medium"
+            }
+         },
+         "customfield_10031":"None",
+         "fixVersions":[
+            
+         ],
+         "aggregatetimespent":"None",
+         "resolution":"None",
+         "customfield_10027":"None",
+         "customfield_10028":"None",
+         "customfield_10029":"None",
+         "resolutiondate":"None",
+         "workratio":-1,
+         "issuerestriction":{
+            "issuerestrictions":{
+               
+            },
+            "shouldDisplay":true
+         },
+         "watches":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/issue/TPT1-1/watchers",
+            "watchCount":1,
+            "isWatching":true
+         },
+         "lastViewed":"2023-03-03T14:10:22.625-0500",
+         "created":"2023-03-03T13:42:04.341-0500",
+         "customfield_10020":[
+            {
+               "id":34,
+               "name":"TP1 Sprint 2",
+               "state":"future",
+               "boardId":25
+            }
+         ],
+         "customfield_10021":"None",
+         "customfield_10022":"None",
+         "customfield_10023":"None",
+         "priority":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/priority/3",
+            "iconUrl":"https://ncstate2023spring.atlassian.net/images/icons/priorities/medium.svg",
+            "name":"Medium",
+            "id":"3"
+         },
+         "customfield_10024":"None",
+         "customfield_10025":"None",
+         "customfield_10026":"None",
+         "labels":[
+            
+         ],
+         "customfield_10016":5.0,
+         "customfield_10017":"None",
+         "customfield_10018":{
+            "hasEpicLinkFieldDependency":false,
+            "showField":false,
+            "nonEditableReason":{
+               "reason":"PLUGIN_LICENSE_ERROR",
+               "message":"The Parent Link is only available to Jira Premium users."
+            }
+         },
+         "customfield_10019":"0|i00093:",
+         "aggregatetimeoriginalestimate":"None",
+         "timeestimate":"None",
+         "versions":[
+            
+         ],
+         "issuelinks":[
+            
+         ],
+         "assignee":"None",
+         "updated":"2023-03-03T14:11:20.847-0500",
+         "status":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/status/10087",
+            "description":"",
+            "iconUrl":"https://ncstate2023spring.atlassian.net/",
+            "name":"To Do",
+            "id":"10087",
+            "statusCategory":{
+               "self":"https://ncstate2023spring.atlassian.net/rest/api/2/statuscategory/2",
+               "id":2,
+               "key":"new",
+               "colorName":"blue-gray",
+               "name":"To Do"
+            }
+         },
+         "components":[
+            
+         ],
+         "timeoriginalestimate":"None",
+         "description":"This is an example description",
+         "customfield_10010":"None",
+         "customfield_10014":"None",
+         "timetracking":{
+            
+         },
+         "customfield_10015":"None",
+         "customfield_10005":"None",
+         "customfield_10006":"None",
+         "security":"None",
+         "customfield_10007":"None",
+         "customfield_10008":"None",
+         "aggregatetimeestimate":"None",
+         "customfield_10009":"None",
+         "attachment":[
+            
+         ],
+         "summary":"Test Issue Creation #1",
+         "creator":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/user?accountId=63c9696f176040ff3bd2462b",
+            "accountId":"63c9696f176040ff3bd2462b",
+            "avatarUrls":{
+               "48x48":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+               "24x24":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+               "16x16":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+               "32x32":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png"
+            },
+            "displayName":"Joel Chacko",
+            "active":true,
+            "timeZone":"America/New_York",
+            "accountType":"atlassian"
+         },
+         "subtasks":[
+            
+         ],
+         "reporter":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/user?accountId=63c9696f176040ff3bd2462b",
+            "accountId":"63c9696f176040ff3bd2462b",
+            "avatarUrls":{
+               "48x48":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+               "24x24":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+               "16x16":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png",
+               "32x32":"https://secure.gravatar.com/avatar/2c2e2df72cb34aa9b1bc97ea8463cdef?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJC-0.png"
+            },
+            "displayName":"Joel Chacko",
+            "active":true,
+            "timeZone":"America/New_York",
+            "accountType":"atlassian"
+         },
+         "aggregateprogress":{
+            "progress":0,
+            "total":0
+         },
+         "customfield_10001":"None",
+         "customfield_10002":"None",
+         "customfield_10003":"None",
+         "customfield_10004":"None",
+         "environment":"None",
+         "duedate":"None",
+         "progress":{
+            "progress":0,
+            "total":0
+         },
+         "comment":{
+            "comments":[
+               
+            ],
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/3/issue/10138/comment",
+            "maxResults":0,
+            "total":0,
+            "startAt":0
+         },
+         "votes":{
+            "self":"https://ncstate2023spring.atlassian.net/rest/api/2/issue/TPT1-1/votes",
+            "votes":0,
+            "hasVoted":false
+         },
+         "worklog":{
+            "startAt":0,
+            "maxResults":20,
+            "total":0,
+            "worklogs":[
+               
+            ]
+         }
+      }
+   }
+}

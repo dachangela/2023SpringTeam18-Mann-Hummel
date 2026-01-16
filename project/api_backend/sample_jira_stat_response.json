@@ -1,0 +1,70 @@
+{
+	"1": {
+		"date": "ISO Date",
+        "issues_completed_successfully": 2,
+        "issues_moved_back": {
+	        "misunderstood": 3,
+	        "implementation_failure": 4
+        },
+		"issues_out_of_backlog": {
+			"tasks": 8,
+			"bugs": 6,
+			"story": 10
+		},
+        "issues_in_backlog": {
+			"tasks": 10,
+			"bugs": 12,
+			"story": 5
+        }
+        },
+	"2": {
+		"date": "ISO Date",
+        "issues_completed_successfully": 0,
+        "issues_moved_back": {
+	        "misunderstood": 1,
+	        "implementation_failure": 3
+        },
+		"issues_out_of_backlog": {
+			"tasks": 3,
+			"bugs": 2,
+			"story": 1
+		},
+        "issues_in_backlog": {
+			"tasks": 7,
+			"bugs": 10,
+			"story": 4
+        }
+	},
+	"3": {
+		"date": "ISO Date",
+        "issues_completed_successfully": 5,
+        "issues_moved_back": {
+            "misunderstood": 2,
+            "implementation_failure": 6
+        },
+		"issues_out_of_backlog": {
+			"tasks": 2,
+			"bugs": 2,
+			"story": 2
+		},
+        "issues_in_backlog": {
+			"tasks": 5,
+			"bugs": 8,
+			"story": 2
+        }
+    },
+    "fullview" : {
+	    "Average_days_task_overdue": 3,
+        "total_issues": 175,
+        "issues_completed_successfully": 7,
+        "issues_moved_back": {
+		    "misunderstood": 6,
+		    "implementation_failure": 13
+        },
+	    "issues_out_of_backlog": {
+			"tasks": 13,
+			"bugs": 10,
+			"story": 13
+		}
+    }
+}
